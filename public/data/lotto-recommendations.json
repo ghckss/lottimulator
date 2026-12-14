@@ -1,10 +1,10 @@
 {
   "basis": {
-    "round": 1254,
-    "drawDate": "2026-12-12",
-    "sourceLatestRound": 1253,
-    "totalDraws": 1253,
-    "generatedAt": "2026-12-07"
+    "round": 1255,
+    "drawDate": "2026-12-19",
+    "sourceLatestRound": 1254,
+    "totalDraws": 1254,
+    "generatedAt": "2026-12-14"
   },
   "methods": [
     {
@@ -15,63 +15,63 @@
       "scores": [
         {
           "number": 1,
-          "score": 0.8042
+          "score": 0.7799
         },
         {
           "number": 2,
-          "score": 0.7281
+          "score": 0.7661
         },
         {
           "number": 3,
-          "score": 0.9461
+          "score": 0.9541
         },
         {
           "number": 4,
-          "score": 0.7623
+          "score": 0.7523
         },
         {
           "number": 5,
-          "score": 0.6708
+          "score": 0.6649
         },
         {
           "number": 6,
-          "score": 0.7888
+          "score": 0.7996
         },
         {
           "number": 7,
-          "score": 0.8718
+          "score": 0.8714
         },
         {
           "number": 8,
-          "score": 0.6927
+          "score": 0.7369
         },
         {
           "number": 9,
-          "score": 0.692
+          "score": 0.7376
         },
         {
           "number": 10,
-          "score": 0.7477
+          "score": 0.767
         },
         {
           "number": 11,
-          "score": 0.7668
+          "score": 0.7646
         },
         {
           "number": 12,
-          "score": 0.8407
+          "score": 0.8247
         },
         {
           "number": 13,
-          "score": 0.9838
+          "score": 0.9902
         },
         {
           "number": 14,
-          "score": 0.7373
+          "score": 0.7655
         },
         {
           "number": 15,
-          "score": 0.9292
+          "score": 0.9332
         },
         {
           "number": 16,
@@ -79,119 +79,119 @@
         },
         {
           "number": 17,
-          "score": 0.8717
+          "score": 0.8584
         },
         {
           "number": 18,
-          "score": 0.961
+          "score": 0.9861
         },
         {
           "number": 19,
-          "score": 0.8633
+          "score": 0.8915
         },
         {
           "number": 20,
-          "score": 0.7764
+          "score": 0.7763
         },
         {
           "number": 21,
-          "score": 0.7694
+          "score": 0.7757
         },
         {
           "number": 22,
-          "score": 0.7455
+          "score": 0.7895
         },
         {
           "number": 23,
-          "score": 0.8058
+          "score": 0.8079
         },
         {
           "number": 24,
-          "score": 0.8773
+          "score": 0.9067
         },
         {
           "number": 25,
-          "score": 0.7243
+          "score": 0.7476
         },
         {
           "number": 26,
-          "score": 0.7651
+          "score": 0.7494
         },
         {
           "number": 27,
-          "score": 0.921
+          "score": 0.9363
         },
         {
           "number": 28,
-          "score": 0.9118
+          "score": 0.9412
         },
         {
           "number": 29,
-          "score": 0.7496
+          "score": 0.7797
         },
         {
           "number": 30,
-          "score": 0.9103
+          "score": 0.917
         },
         {
           "number": 31,
-          "score": 0.8994
+          "score": 0.9133
         },
         {
           "number": 32,
-          "score": 0.7547
+          "score": 0.7541
         },
         {
           "number": 33,
-          "score": 0.7907
+          "score": 0.8638
         },
         {
           "number": 34,
-          "score": 0.8547
+          "score": 0.837
         },
         {
           "number": 35,
-          "score": 0.8042
+          "score": 0.7924
         },
         {
           "number": 36,
-          "score": 0.7454
+          "score": 0.7867
         },
         {
           "number": 37,
-          "score": 0.8889
+          "score": 0.8974
         },
         {
           "number": 38,
-          "score": 0.9287
+          "score": 0.9328
         },
         {
           "number": 39,
-          "score": 0.8335
+          "score": 0.7416
         },
         {
           "number": 40,
-          "score": 0.7775
+          "score": 0.7927
         },
         {
           "number": 41,
-          "score": 0.7083
+          "score": 0.7796
         },
         {
           "number": 42,
-          "score": 0.7903
+          "score": 0.8253
         },
         {
           "number": 43,
-          "score": 0.7338
+          "score": 0.7364
         },
         {
           "number": 44,
-          "score": 0.7851
+          "score": 0.8097
         },
         {
           "number": 45,
-          "score": 0.8028
+          "score": 0.8398
         }
       ],
       "groups": [
@@ -199,100 +199,100 @@
           "id": 1,
           "label": "조합 1",
           "drawOrder": [
-            35,
-            9,
-            33,
-            22,
-            27,
-            4
+            20,
+            26,
+            1,
+            15,
+            14,
+            22
           ],
           "sortedNumbers": [
-            4,
-            9,
+            1,
+            14,
+            15,
+            20,
             22,
-            27,
-            33,
-            35
+            26
           ]
         },
         {
           "id": 2,
           "label": "조합 2",
           "drawOrder": [
-            43,
-            22,
-            31,
-            20,
+            26,
+            35,
+            44,
             10,
-            8
+            3,
+            4
           ],
           "sortedNumbers": [
-            8,
+            3,
+            4,
             10,
-            20,
-            22,
-            31,
-            43
+            26,
+            35,
+            44
           ]
         },
         {
           "id": 3,
           "label": "조합 3",
           "drawOrder": [
-            45,
+            38,
+            31,
+            30,
+            15,
             1,
-            19,
-            13,
-            43,
-            8
+            9
           ],
           "sortedNumbers": [
             1,
-            8,
-            13,
-            19,
-            43,
-            45
+            9,
+            15,
+            30,
+            31,
+            38
           ]
         },
         {
           "id": 4,
           "label": "조합 4",
           "drawOrder": [
-            16,
-            37,
-            26,
+            12,
+            33,
+            14,
             8,
-            30,
-            20
+            44,
+            32
           ],
           "sortedNumbers": [
             8,
-            16,
-            20,
-            26,
-            30,
-            37
+            12,
+            14,
+            32,
+            33,
+            44
           ]
         },
         {
           "id": 5,
           "label": "조합 5",
           "drawOrder": [
-            14,
-            2,
+            32,
+            26,
+            42,
             36,
-            21,
-            40,
-            18
+            3,
+            14
           ],
           "sortedNumbers": [
-            2,
+            3,
             14,
-            18,
-            21,
+            26,
+            32,
             36,
-            40
+            42
           ]
         }
       ]
@@ -397,7 +397,7 @@
         },
         {
           "number": 24,
-          "score": 0.8353
+          "score": 0.8617
         },
         {
           "number": 25,
@@ -433,7 +433,7 @@
         },
         {
           "number": 33,
-          "score": 0.8377
+          "score": 0.8641
         },
         {
           "number": 34,
@@ -445,7 +445,7 @@
         },
         {
           "number": 36,
-          "score": 0.7605
+          "score": 0.7869
         },
         {
           "number": 37,
@@ -457,7 +457,7 @@
         },
         {
           "number": 39,
-          "score": 0.7013
+          "score": 0.7277
         },
         {
           "number": 40,
@@ -465,7 +465,7 @@
         },
         {
           "number": 41,
-          "score": 0.7071
+          "score": 0.7335
         },
         {
           "number": 42,
@@ -473,7 +473,7 @@
         },
         {
           "number": 43,
-          "score": 0.6473
+          "score": 0.6737
         },
         {
           "number": 44,
@@ -489,100 +489,100 @@
           "id": 1,
           "label": "조합 1",
           "drawOrder": [
-            35,
-            14,
-            6,
+            8,
+            15,
             37,
-            33,
-            41
+            18,
+            42,
+            43
           ],
           "sortedNumbers": [
-            6,
-            14,
-            33,
-            35,
+            8,
+            15,
+            18,
             37,
-            41
+            42,
+            43
           ]
         },
         {
           "id": 2,
           "label": "조합 2",
           "drawOrder": [
-            27,
-            9,
-            14,
-            33,
-            2,
-            42
+            34,
+            3,
+            11,
+            28,
+            36,
+            6
           ],
           "sortedNumbers": [
-            2,
-            9,
-            14,
-            27,
-            33,
-            42
+            3,
+            6,
+            11,
+            28,
+            34,
+            36
           ]
         },
         {
           "id": 3,
           "label": "조합 3",
           "drawOrder": [
-            18,
-            34,
-            1,
-            17,
-            37,
-            35
+            27,
+            43,
+            16,
+            11,
+            30,
+            22
           ],
           "sortedNumbers": [
-            1,
-            17,
-            18,
-            34,
-            35,
-            37
+            11,
+            16,
+            22,
+            27,
+            30,
+            43
           ]
         },
         {
           "id": 4,
           "label": "조합 4",
           "drawOrder": [
-            37,
-            14,
-            10,
-            16,
-            15,
-            39
+            35,
+            18,
+            2,
+            32,
+            31,
+            41
           ],
           "sortedNumbers": [
-            10,
-            14,
-            15,
-            16,
-            37,
-            39
+            2,
+            18,
+            31,
+            32,
+            35,
+            41
           ]
         },
         {
           "id": 5,
           "label": "조합 5",
           "drawOrder": [
-            9,
-            45,
-            39,
-            8,
+            36,
+            19,
+            35,
             30,
-            32
+            22,
+            26
           ],
           "sortedNumbers": [
-            8,
-            9,
+            19,
+            22,
+            26,
             30,
-            32,
-            39,
-            45
+            35,
+            36
           ]
         }
       ]
@@ -687,7 +687,7 @@
         },
         {
           "number": 24,
-          "score": 0.8989
+          "score": 0.9043
         },
         {
           "number": 25,
@@ -723,7 +723,7 @@
         },
         {
           "number": 33,
-          "score": 0.9362
+          "score": 0.9415
         },
         {
           "number": 34,
@@ -735,7 +735,7 @@
         },
         {
           "number": 36,
-          "score": 0.883
+          "score": 0.8883
         },
         {
           "number": 37,
@@ -747,7 +747,7 @@
         },
         {
           "number": 39,
-          "score": 0.8936
+          "score": 0.8989
         },
         {
           "number": 40,
@@ -755,7 +755,7 @@
         },
         {
           "number": 41,
-          "score": 0.8085
+          "score": 0.8138
         },
         {
           "number": 42,
@@ -763,7 +763,7 @@
         },
         {
           "number": 43,
-          "score": 0.8883
+          "score": 0.8936
         },
         {
           "number": 44,
@@ -779,100 +779,100 @@
           "id": 1,
           "label": "조합 1",
           "drawOrder": [
-            44,
+            33,
+            45,
+            6,
             19,
             34,
-            21,
-            35,
-            32
+            38
           ],
           "sortedNumbers": [
+            6,
             19,
-            21,
-            32,
+            33,
             34,
-            35,
-            44
+            38,
+            45
           ]
         },
         {
           "id": 2,
           "label": "조합 2",
           "drawOrder": [
-            2,
-            11,
-            9,
-            18,
-            29,
-            17
+            16,
+            41,
+            34,
+            5,
+            8,
+            36
           ],
           "sortedNumbers": [
-            2,
-            9,
-            11,
-            17,
-            18,
-            29
+            5,
+            8,
+            16,
+            34,
+            36,
+            41
           ]
         },
         {
           "id": 3,
           "label": "조합 3",
           "drawOrder": [
-            38,
-            2,
-            4,
-            32,
-            14,
-            40
+            24,
+            34,
+            29,
+            23,
+            18,
+            9
           ],
           "sortedNumbers": [
-            2,
-            4,
-            14,
-            32,
-            38,
-            40
+            9,
+            18,
+            23,
+            24,
+            29,
+            34
           ]
         },
         {
           "id": 4,
           "label": "조합 4",
           "drawOrder": [
-            17,
-            19,
             21,
-            9,
-            28,
-            26
+            44,
+            39,
+            8,
+            42,
+            11
           ],
           "sortedNumbers": [
-            9,
-            17,
-            19,
+            8,
+            11,
             21,
-            26,
-            28
+            39,
+            42,
+            44
           ]
         },
         {
           "id": 5,
           "label": "조합 5",
           "drawOrder": [
-            14,
-            28,
-            13,
-            38,
-            33,
-            25
+            16,
+            40,
+            10,
+            7,
+            31,
+            6
           ],
           "sortedNumbers": [
-            13,
-            14,
-            25,
-            28,
-            33,
-            38
+            6,
+            7,
+            10,
+            16,
+            31,
+            40
           ]
         }
       ]
@@ -885,51 +885,51 @@
       "scores": [
         {
           "number": 1,
-          "score": 0.8446
+          "score": 0.8345
         },
         {
           "number": 2,
-          "score": 0.7634
+          "score": 0.7747
         },
         {
           "number": 3,
-          "score": 0.9234
+          "score": 0.9241
         },
         {
           "number": 4,
-          "score": 0.7937
+          "score": 0.7886
         },
         {
           "number": 5,
-          "score": 0.7099
+          "score": 0.7063
         },
         {
           "number": 6,
-          "score": 0.8695
+          "score": 0.8712
         },
         {
           "number": 7,
-          "score": 0.8948
+          "score": 0.8927
         },
         {
           "number": 8,
-          "score": 0.7537
+          "score": 0.7671
         },
         {
           "number": 9,
-          "score": 0.7391
+          "score": 0.753
         },
         {
           "number": 10,
-          "score": 0.7771
+          "score": 0.782
         },
         {
           "number": 11,
-          "score": 0.8319
+          "score": 0.8294
         },
         {
           "number": 12,
-          "score": 0.9116
+          "score": 0.9042
         },
         {
           "number": 13,
@@ -937,131 +937,131 @@
         },
         {
           "number": 14,
-          "score": 0.82
+          "score": 0.8278
         },
         {
           "number": 15,
-          "score": 0.9079
+          "score": 0.9073
         },
         {
           "number": 16,
-          "score": 0.9971
+          "score": 0.9949
         },
         {
           "number": 17,
-          "score": 0.8391
+          "score": 0.8327
         },
         {
           "number": 18,
-          "score": 0.9679
+          "score": 0.9744
         },
         {
           "number": 19,
-          "score": 0.906
+          "score": 0.9136
         },
         {
           "number": 20,
-          "score": 0.8335
+          "score": 0.8316
         },
         {
           "number": 21,
-          "score": 0.8354
+          "score": 0.8357
         },
         {
           "number": 22,
-          "score": 0.7785
+          "score": 0.7918
         },
         {
           "number": 23,
-          "score": 0.8075
+          "score": 0.8064
         },
         {
           "number": 24,
-          "score": 0.8901
+          "score": 0.909
         },
         {
           "number": 25,
-          "score": 0.7557
+          "score": 0.7619
         },
         {
           "number": 26,
-          "score": 0.8115
+          "score": 0.8044
         },
         {
           "number": 27,
-          "score": 0.9559
+          "score": 0.959
         },
         {
           "number": 28,
-          "score": 0.9138
+          "score": 0.9218
         },
         {
           "number": 29,
-          "score": 0.7988
+          "score": 0.8073
         },
         {
           "number": 30,
-          "score": 0.8666
+          "score": 0.867
         },
         {
           "number": 31,
-          "score": 0.9042
+          "score": 0.9069
         },
         {
           "number": 32,
-          "score": 0.778
+          "score": 0.7761
         },
         {
           "number": 33,
-          "score": 0.8741
+          "score": 0.9078
         },
         {
           "number": 34,
-          "score": 0.9095
+          "score": 0.9015
         },
         {
           "number": 35,
-          "score": 0.8502
+          "score": 0.8443
         },
         {
           "number": 36,
-          "score": 0.8142
+          "score": 0.8373
         },
         {
           "number": 37,
-          "score": 0.8867
+          "score": 0.8877
         },
         {
           "number": 38,
-          "score": 0.9668
+          "score": 0.9661
         },
         {
           "number": 39,
-          "score": 0.8277
+          "score": 0.8054
         },
         {
           "number": 40,
-          "score": 0.8349
+          "score": 0.8382
         },
         {
           "number": 41,
-          "score": 0.758
+          "score": 0.7914
         },
         {
           "number": 42,
-          "score": 0.8261
+          "score": 0.8362
         },
         {
           "number": 43,
-          "score": 0.7735
+          "score": 0.7835
         },
         {
           "number": 44,
-          "score": 0.8428
+          "score": 0.8494
         },
         {
           "number": 45,
-          "score": 0.8742
+          "score": 0.8848
         }
       ],
       "groups": [
@@ -1069,20 +1069,20 @@
           "id": 1,
           "label": "합의 조합",
           "drawOrder": [
-            14,
-            9,
-            37,
-            33,
-            35,
-            2
+            34,
+            36,
+            26,
+            8,
+            16,
+            18
           ],
           "sortedNumbers": [
-            2,
-            9,
-            14,
-            33,
-            35,
-            37
+            8,
+            16,
+            18,
+            26,
+            34,
+            36
           ]
         }
       ]
